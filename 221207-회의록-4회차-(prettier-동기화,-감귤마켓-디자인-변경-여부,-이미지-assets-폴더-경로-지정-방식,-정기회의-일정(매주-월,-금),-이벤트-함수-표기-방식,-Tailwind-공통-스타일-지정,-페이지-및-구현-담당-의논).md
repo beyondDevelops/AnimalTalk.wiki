@@ -7,7 +7,7 @@
 
 1. prettier를 맞춥니다.
 
-- prettier.tabWidth: 4
+- editor.tabSize: 2
 - prettier Print Width 80
 - prettier Quote를 쌍따옴표로 지정
 
