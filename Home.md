@@ -1,6 +1,6 @@
 ## 회의록
 
-- [회의록 템플릿](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF-(22-00-00-%ED%9A%8C%EC%9D%98%EB%A1%9D))
+- [회의록 템플릿](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF-(220000-%ED%9A%8C%EC%9D%98%EB%A1%9D-00%ED%9A%8C%EC%B0%A8))
 - [221125 회의록 1회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221125-%ED%9A%8C%EC%9D%98%EB%A1%9D-1%ED%9A%8C%EC%B0%A8)
 - [221127 회의록 2회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221127-%ED%9A%8C%EC%9D%98%EB%A1%9D-2%ED%9A%8C%EC%B0%A8)
 - [221130 회의록 3회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221130-%ED%9A%8C%EC%9D%98%EB%A1%9D--3%ED%9A%8C%EC%B0%A8)
