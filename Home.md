@@ -8,4 +8,4 @@
 - [221207 회의록 4회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221207-%ED%9A%8C%EC%9D%98%EB%A1%9D-4%ED%9A%8C%EC%B0%A8)
    - prettier 설정, 이미지 assets 폴더 경로 지정 방식, 이벤트 함수 표기 방식, Tailwind 공통 스타일 등 논의
 - [221209 회의록 5회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221209-%ED%9A%8C%EC%9D%98%EB%A1%9D-5%ED%9A%8C%EC%B0%A8)
-   - pr, issue 템플릿 적용, 피그마 디자인 변경
+   - pr, issue 템플릿 적용, 피그마 디자인 변경, 브랜치 명칭, 리뷰 시간(오후 4시)
