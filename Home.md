@@ -13,3 +13,6 @@
    - prettier 동기화 확인, 폴더 구조화(페이지, 컴포넌트 나누기), TailwindCSS 공통 설정, useCallback() 사용 안내, Recoil 우리도 사용할까?
 - [221220 회의록 7회차](https://github.com/beyondDevelops/AnimalTalk/wiki/221220-%ED%9A%8C%EC%9D%98%EB%A1%9D-7%ED%9A%8C%EC%B0%A8)
    - UI 디자인 종료 시점 논의, 폴더 트리 구조 개편, 라우터 설정, 포스트맨 또는 썬더클라이언트로 서버 데이터 생성하기, 기능 구현 업무 분배, 로그인 기능 구현 (useContext를 이용하여 전역으로 사용자 정보 제공, 차후 recoil 논의 예정), 페이지 완성
+
+- [221222 회의록 8회차]()
+   - 페이지 업무 분담 (1차)
