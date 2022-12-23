@@ -4,7 +4,7 @@
 - [221125 회의록 1회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221125-%ED%9A%8C%EC%9D%98%EB%A1%9D-1%ED%9A%8C%EC%B0%A8)
 - [221127 회의록 2회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221127-%ED%9A%8C%EC%9D%98%EB%A1%9D-2%ED%9A%8C%EC%B0%A8)
 - [221130 회의록 3회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221130-%ED%9A%8C%EC%9D%98%EB%A1%9D--3%ED%9A%8C%EC%B0%A8)
-   - TDD 도입 여부 및 컨벤션 초안 논의
+   - TDD 도입 및 컨벤션 초안 논의
 - [221207 회의록 4회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221207-%ED%9A%8C%EC%9D%98%EB%A1%9D-4%ED%9A%8C%EC%B0%A8)
    - prettier 설정, 이미지 assets 폴더 경로 지정 방식, 이벤트 함수 표기 방식, Tailwind 공통 스타일 등 논의
 - [221209 회의록 5회차](https://github.com/beyondDevelops/MandarinOrangeMarket/wiki/221209-%ED%9A%8C%EC%9D%98%EB%A1%9D-5%ED%9A%8C%EC%B0%A8)
