@@ -16,3 +16,6 @@
 
 - [221222 회의록 8회차](https://github.com/beyondDevelops/AnimalTalk/wiki/221222-%ED%9A%8C%EC%9D%98%EB%A1%9D-8%ED%9A%8C%EC%B0%A8)
    - 페이지 업무 분담
+
+- [221229 회의록 9회차](https://github.com/beyondDevelops/AnimalTalk/wiki/221229-%ED%9A%8C%EC%9D%98%EB%A1%9D-9%ED%9A%8C%EC%B0%A8)
+   - 페이지 작업 사항 확인, 버그 및 미완성 기능 리스트, 추가로 작업하였으면 하는 것들
