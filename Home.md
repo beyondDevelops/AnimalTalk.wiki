@@ -20,4 +20,4 @@
 - [221229 회의록 9회차](https://github.com/beyondDevelops/AnimalTalk/wiki/221229-%ED%9A%8C%EC%9D%98%EB%A1%9D-9%ED%9A%8C%EC%B0%A8)
    - 페이지 작업 사항 확인, 버그 및 미완성 기능 리스트, 추가로 작업하였으면 하는 것들
 - [230106 회의록 10회차](https://github.com/beyondDevelops/AnimalTalk/wiki/231228-%ED%9A%8C%EC%9D%98%EB%A1%9D-10%ED%9A%8C%EC%B0%A8)
-   - 프로젝트 회고
+   - 추가해야할 기능 및 점검 사항 논의, 진행방향 논의
